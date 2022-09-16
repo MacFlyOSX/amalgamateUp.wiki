@@ -8,7 +8,6 @@ store = {
         numMembers,
         previewImage
       },
-      optionalOrderedList: [],
     },
     singleGroup: {
       groupData,
