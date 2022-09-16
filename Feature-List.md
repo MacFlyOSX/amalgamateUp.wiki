@@ -2,8 +2,6 @@
 ***
 Full CRUD
 
-***
 
 ## Feature #2: Events
-***
 CRD
