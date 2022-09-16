@@ -1,5 +1,4 @@
 ## Feature #1: Groups
-***
 Full CRUD
 
 
