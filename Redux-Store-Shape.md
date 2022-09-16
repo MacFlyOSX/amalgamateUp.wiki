@@ -1,4 +1,4 @@
- ```json
+ ```JS
 store = {
   session: {},
   groups: {
