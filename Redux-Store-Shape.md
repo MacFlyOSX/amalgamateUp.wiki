@@ -1,3 +1,4 @@
+```json
 store = {
   session: {},
   groups: {
@@ -45,3 +46,4 @@ store = {
     },
   },
 };
+```
