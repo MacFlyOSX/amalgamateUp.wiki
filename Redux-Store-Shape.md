@@ -14,8 +14,7 @@ store = {
       GroupImages: [imagesData],
       Organizer: {
         organizerData,
-      },
-      Venues: [venuesData],
+      }
     },
   },
   events: {
@@ -26,22 +25,15 @@ store = {
         previewImage,
         Group: {
           groupData,
-        },
-        Venue: {
-          venueData,
-        },
-      },
+        }
+      }
     },
     singleEvent: {
       eventData,
       numAttending,
       Group: {
-        groupData,
-      },
-      Venue: {
-        venueData,
-      },
-      EventImages: [imagesData],
+        groupData
+      }
     },
   },
 };
